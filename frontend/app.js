@@ -224,6 +224,23 @@ function setupMobileNav() {
   });
 }
 
+function setupHeaderClickState() {
+  const headerBar = document.querySelector(".header-inner");
+  if (!headerBar) {
+    return;
+  }
+
+  headerBar.addEventListener("click", () => {
+    headerBar.setAttribute("data-active", "true");
+  });
+
+  document.addEventListener("click", (event) => {
+    if (!headerBar.contains(event.target)) {
+      headerBar.removeAttribute("data-active");
+    }
+  });
+}
+
 if (typeof document !== "undefined") {
   hydrateCommunity();
   hydrateLinks();
@@ -231,4 +248,5 @@ if (typeof document !== "undefined") {
   hydrateOrganizers();
   hydrateFaq();
   setupMobileNav();
+  setupHeaderClickState();
 }
