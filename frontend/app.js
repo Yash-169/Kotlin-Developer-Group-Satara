@@ -225,19 +225,16 @@ function setupMobileNav() {
 }
 
 function setupHeaderClickState() {
-  const headerBar = document.querySelector(".header-inner");
-  if (!headerBar) {
+  const navLinks = document.querySelectorAll(".nav-list a");
+  if (!navLinks.length) {
     return;
   }
 
-  headerBar.addEventListener("click", () => {
-    headerBar.setAttribute("data-active", "true");
-  });
-
-  document.addEventListener("click", (event) => {
-    if (!headerBar.contains(event.target)) {
-      headerBar.removeAttribute("data-active");
-    }
+  navLinks.forEach((link) => {
+    link.addEventListener("click", () => {
+      navLinks.forEach((item) => item.removeAttribute("data-active"));
+      link.setAttribute("data-active", "true");
+    });
   });
 }
 
