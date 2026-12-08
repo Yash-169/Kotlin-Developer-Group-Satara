@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kotlin User Group Satara (KUG Satara)</title>
+  <meta name="description" content="Practical Kotlin meetups for students and working developers in Satara, Maharashtra. Free, beginner-friendly, and developer-led.">
+  <meta property="og:title" content="Kotlin User Group Satara (KUG Satara)">
+  <meta property="og:description" content="Practical Kotlin meetups for students and working developers in Satara, Maharashtra. Free, beginner-friendly, and developer-led.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <svg class="brand-mark" width="28" height="28" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="7" fill="#111318" />
+          <path d="M9 7h6.5v8.2L22.2 7H27l-7.8 9L27 25h-4.9l-6.6-7.6V25H9V7z" fill="#7F52FF" />
+          <circle cx="24" cy="9.5" r="2" fill="#FFFFFF" />
+        </svg>
+        <span class="brand-name" data-community-name>Kotlin User Group Satara</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+        data-nav-toggle
+      >
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Primary" data-nav>
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#topics">Topics</a></li>
+          <li><a href="#meetups">Meetups</a></li>
+          <li><a href="#organizers">Organizers</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm" href="#meetups" data-link="join">Join community</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow" data-location>Satara, Maharashtra · India</p>
+        <h1>Practical Kotlin meetups for Satara’s developers.</h1>
+        <p class="hero-copy" data-tagline>
+          Practical Kotlin meetups for students and working developers in Satara. Free, local, developer-led sessions focused on real code, live walkthroughs, and open Q&amp;A.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#meetups" data-link="join">Join community</a>
+          <a class="btn btn-secondary" href="#speak-host" data-link="submitTalk">Propose a talk</a>
+          <a class="btn-text" href="#meetups">See meetup status</a>
+        </div>
+
+        <ul class="facts-strip" aria-label="Community highlights">
+          <li>Free entry</li>
+          <li>Beginner-friendly</li>
+          <li>Code over hype</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="about" class="section section-muted">
+      <div class="container">
+        <div class="section-header">
+          <h2>How sessions work</h2>
+          <p class="section-lead">
+            Local peers, code on screen, open Q&amp;A, and zero recruiter spam. Whether you are writing your first Kotlin function in college or shipping production apps, you belong in the room.
+          </p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Real code first</h3>
+            <p>Speakers walk through actual editors, tests, and architecture trade-offs instead of generic marketing slide decks.</p>
+          </article>
+          <article class="card">
+            <h3>Beginner-safe rooms</h3>
+            <p>Ask basic questions without hesitation. Knowing basic programming in Java, Python, C++, or JavaScript is plenty to start.</p>
+          </article>
+          <article class="card">
+            <h3>No sales pitches</h3>
+            <p>Sessions stay focused on engineering craft—no recruiter booths, cold pitches, or pay-to-play sponsor talks.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="topics" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Topics we cover</h2>
+          <p class="section-lead">Four core tracks across mobile, backend, multiplatform, and language fundamentals.</p>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Android &amp; Compose</h3>
+            <p>Modern declarative UI, state management, and predictable app architecture on Android.</p>
+            <ul class="tag-list">
+              <li>Compose state &amp; effects</li>
+              <li>Navigation &amp; ViewModels</li>
+              <li>UI &amp; screenshot testing</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Kotlin Multiplatform</h3>
+            <p>Sharing business logic, networking, and data layers cleanly across Android, iOS, and desktop.</p>
+            <ul class="tag-list">
+              <li>Shared domain &amp; Ktor client</li>
+              <li>Expect/actual boundaries</li>
+              <li>Compose Multiplatform basics</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Backend (Ktor &amp; Spring)</h3>
+            <p>Building fast, type-safe HTTP APIs, background workers, and database services on the JVM.</p>
+            <ul class="tag-list">
+              <li>Ktor routing &amp; plugins</li>
+              <li>Spring Boot with Kotlin</li>
+              <li>Exposed &amp; SQL testing</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Language &amp; Coroutines</h3>
+            <p>Idiomatic Kotlin features, structured concurrency, and writing maintainable code.</p>
+            <ul class="tag-list">
+              <li>Coroutines &amp; Flow</li>
+              <li>Sealed hierarchies &amp; DSLs</li>
+              <li>Null safety &amp; refactoring</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="meetups" class="section section-muted">
+      <div class="container">
+        <div class="section-header">
+          <h2>Next meetup</h2>
+          <p class="section-lead">Honest status and upcoming session details.</p>
+        </div>
+        <article class="meetup-card" data-meetup>
+          <div class="meetup-meta">
+            <span class="badge" data-meetup-badge>Status: TBA</span>
+            <span class="meetup-date" data-meetup-date>Date to be announced</span>
+          </div>
+          <h3 data-meetup-title>Inaugural meetup — date TBA</h3>
+          <p class="meetup-venue"><strong>Venue:</strong> <span data-meetup-venue>Satara (venue being finalized)</span></p>
+          <p class="meetup-summary" data-meetup-summary>
+            Planned starter agenda: why Kotlin beyond syntax, a small Compose or Ktor walkthrough, and open Q&amp;A.
+          </p>
+          <div class="meetup-actions">
+            <a class="btn btn-primary" href="#meetups" data-meetup-rsvp>RSVP</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="speak-host" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Speak &amp; Host</h2>
+          <p class="section-lead">Help run the next session by sharing a walkthrough or offering a room in Satara.</p>
+        </div>
+        <div class="grid-2">
+          <article class="card speak-card">
+            <h3>Talk formats</h3>
+            <p>First-time speakers are welcome. Pick a format that fits your topic:</p>
+            <ul class="format-list">
+              <li><strong>10 min — Lightning talk:</strong> One focused tip, library, or debugging story.</li>
+              <li><strong>30 min — Standard session:</strong> A practical walkthrough with code and Q&amp;A.</li>
+              <li><strong>60 min — Hands-on workshop:</strong> Guided coding session where attendees build along.</li>
+            </ul>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="#speak-host" data-link="submitTalk">Propose a talk</a>
+            </div>
+          </article>
+
+          <article class="card host-card">
+            <h3>Offer a venue</h3>
+            <p>Colleges, coworking spaces, and engineering offices in Satara can host with a simple setup:</p>
+            <ul class="checklist">
+              <li>Projector or large TV with HDMI / USB-C input</li>
+              <li>Reliable power outlets for speaker laptops</li>
+              <li>Wi-Fi access for live demos</li>
+              <li>Seating for 30–60 attendees</li>
+            </ul>
+            <div class="card-actions">
+              <a class="btn btn-secondary" href="#speak-host" data-link="hostVenue">Offer a venue</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="organizers" class="section section-muted">
+      <div class="container">
+        <div class="section-header">
+          <h2>Organizers &amp; Code of Conduct</h2>
+          <p class="section-lead">Accountable local maintainers and clear expectations for every room.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="organizers-list" data-organizers>
+            <article class="card organizer-card">
+              <h3>Yash Gogawale</h3>
+              <p class="organizer-role">Organizer</p>
+              <p>Coordinating Satara's first Kotlin sessions, speaker slots, and beginner-friendly code reviews.</p>
+            </article>
+          </div>
+
+          <article class="card coc-card">
+            <h3>Code of Conduct</h3>
+            <p>Every KUG Satara meetup and online channel follows four core rules:</p>
+            <ul class="checklist">
+              <li><strong>Harassment-free space:</strong> Respect all attendees regardless of background or experience level.</li>
+              <li><strong>No recruiter pitches:</strong> Keep talks and hallways focused on learning, not unsolicited hiring spam.</li>
+              <li><strong>Beginner-safe:</strong> Welcome questions at every level without gatekeeping or condescension.</li>
+              <li><strong>Organizer escalation:</strong> Report any issue directly to an organizer on-site or via contact email.</li>
+            </ul>
+            <div class="card-actions">
+              <a class="btn-text" href="#organizers" data-link="codeOfConduct">Read full Code of Conduct</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Frequently asked questions</h2>
+          <p class="section-lead">Quick answers before you attend or propose a session.</p>
+        </div>
+
+        <div class="faq-list" data-faq>
+          <details class="faq-item">
+            <summary>Does it cost anything to attend?</summary>
+            <p>No. Meetups are free and community-run.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Do I need production Kotlin experience?</summary>
+            <p>No. Knowing basic programming in Java, Python, C++, or JavaScript is enough to follow along.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is this only for Android developers?</summary>
+            <p>No. Sessions also cover backend services (Ktor, Spring), Kotlin Multiplatform, coroutines, and testing.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is KUG Satara an official JetBrains group?</summary>
+            <p>Not yet. Treat this page as an independent local group until an official directory listing is approved and linked.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-info">
+        <p class="footer-title">Kotlin User Group Satara · Satara, Maharashtra</p>
+        <p class="footer-notice" data-independent-notice>
+          Independent local developer group. Not affiliated with, endorsed by, or officially listed by JetBrains unless explicitly stated.
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="#top" data-link="github">GitHub</a>
+        <a href="#top" data-link="email">Email</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
