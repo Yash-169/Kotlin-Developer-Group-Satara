@@ -42,6 +42,18 @@ export const organizers = [
     role: "Organizer",
     bio: "Coordinating Satara's first Kotlin sessions, speaker slots, and beginner-friendly code reviews.",
     url: ""
+  },
+  {
+    name: "Aryan Choudhari",
+    role: "Co-Organizer",
+    bio: "Supporting session planning, local developer outreach, and hands-on Kotlin workshops in Satara.",
+    url: ""
+  },
+  {
+    name: "Tanmay Damre",
+    role: "Co-Organizer",
+    bio: "Helping coordinate community sessions, logistics, and developer engagement in Satara.",
+    url: ""
   }
 ];
 
